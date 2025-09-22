@@ -34,19 +34,19 @@ public class Vehicle {
 
     public void setCapacity(int capacity) {
         if(!Utils.checkNumber(capacity))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Capacity less zero");
         this.capacity = capacity;
     }
 
     public void setLicensePlate(String licensePlate) {
         if(!Utils.checkLicensePlate(licensePlate))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Incorrect licensePlate");
         this.licensePlate = licensePlate;
     }
 
     public void setModel(String model) {
         if(!Utils.checkString(model))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Incorrect model");
         this.model = model;
     }
 

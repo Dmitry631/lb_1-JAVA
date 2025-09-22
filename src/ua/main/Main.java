@@ -4,11 +4,47 @@ import ua.model.*;
 
 public class Main {
     public static void main(String[] argv){
-//        Vehicle obj = new Vehicle("AE0606EA", "Scania", 3);
-//        Driver obj = new Driver("Dmitry", "Rodenko", "qwety");
-//        Route obj1 = new Route("KR", "CH", 867);
-//        Shipment o = new Shipment(obj, obj1, "cargo", "20.03.2025");
-        Warehouse obj = new Warehouse("WAREHOUSE", "KOL125");
-        System.out.println(obj.toString());
+        showClasses();
+        showErrors();
+
+    }
+
+    public static void showClasses(){
+        Vehicle vehicle = new Vehicle("AE0606EA", "Scania", 3);
+        System.out.println(vehicle.toString());
+
+        Driver driver = new Driver("Dmitry", "Rodenko", "qwety");
+        System.out.println(driver.getLastName());
+        driver.setLastName("Surname");
+        System.out.println(driver.getLastName());
+
+
+
+        Route route = new Route("KR", "CH", 867);
+        System.out.println(route.toString());
+
+
+        Shipment shipment = new Shipment(vehicle, route, "cargo", "20.03.2025");
+        System.out.println(shipment.toString());
+
+
+        Object warehouse = Warehouse.createWarehouse("Warehouse", "Ch");
+//        Warehouse warehouse = new Warehouse("Warehouse", "CH");
+        System.out.println(warehouse);
+//        System.out.println(warehouse.location());
+    }
+
+    public static void showErrors(){
+        String incorrect_string;
+//        incorrect_string = "";
+//        Vehicle vehicle = new Vehicle(incorrect_string, "Scania", 3);
+//        System.out.println(vehicle.toString());
+
+//        incorrect_string = "Name111";
+//        Driver driver = new Driver(incorrect_string, "Surname", "LicenseNumber");
+//        System.out.println(driver.toString());
+
+        Object route = new Route("KR", "CH", -7);
+        System.out.println(route.toString());
     }
 }

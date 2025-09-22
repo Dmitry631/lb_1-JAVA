@@ -43,7 +43,7 @@ public class Shipment {
 
     public void setCargo(String cargo) {
         if(!Utils.checkString(cargo))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Incorrect cargo");
         this.cargo = cargo;
     }
 
@@ -53,7 +53,7 @@ public class Shipment {
 
     public void setShipmentDate(String shipmentDate) {
         if(!Utils.checkDate(shipmentDate))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Incorrect date");
         this.shipmentDate = shipmentDate;
     }
 

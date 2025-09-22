@@ -4,6 +4,7 @@ import ua.util.Utils;
 
 import java.util.Objects;
 
+
 public class Warehouse {
     private String name;
     private String location;
@@ -12,6 +13,12 @@ public class Warehouse {
         setName(name);
         setLocation(location);
     }
+
+    public static Warehouse createWarehouse(String name, String location){
+        return new Warehouse(name, location);
+    }
+
+
 
     public String getName() {
         return name;

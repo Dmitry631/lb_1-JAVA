@@ -4,6 +4,7 @@ import ua.util.Utils;
 
 import java.util.Objects;
 
+//public record Driver(String firstName, String lastName, String licenseNumber){ }
 public class Driver {
     private String firstName;
     private String lastName;
@@ -33,19 +34,19 @@ public class Driver {
 
     public void setFirstName(String firstName) {
         if(!Utils.checkNamedData(firstName))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Incorrect name");
         this.firstName = firstName;
     }
 
     public void setLastName(String lastName) {
         if(!Utils.checkNamedData(lastName))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Incorrect surname");
         this.lastName = lastName;
     }
 
     public void setLicenseNumber(String licenseNumber) {
         if(!Utils.checkString(licenseNumber))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Empty licenseNumber");
         this.licenseNumber = licenseNumber;
     }
 
@@ -70,4 +71,6 @@ public class Driver {
     public int hashCode() {
         return Objects.hash(firstName, lastName, licenseNumber);
     }
+
+
 }

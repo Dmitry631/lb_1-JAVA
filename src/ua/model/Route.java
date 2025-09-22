@@ -21,19 +21,19 @@ public class Route {
 
     public void setOrigin(String origin) {
         if(!Utils.checkString(origin))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Incorrect origin");
         this.origin = origin;
     }
 
     public void setDestination(String destination) {
         if(!Utils.checkString(destination))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Incorrect destination");
         this.destination = destination;
     }
 
     public void setDistance(double distance) {
         if(!Utils.checkDistance(distance))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Distance less zero");
         this.distance = distance;
     }
 

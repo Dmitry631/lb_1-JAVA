@@ -28,8 +28,8 @@ public class Main {
         System.out.println(shipment.toString());
 
 
-        Object warehouse = Warehouse.createWarehouse("Warehouse", "Ch");
-//        Warehouse warehouse = new Warehouse("Warehouse", "CH");
+//        Object warehouse = Warehouse.createWarehouse("Warehouse", "Ch");
+        Warehouse warehouse = new Warehouse("Warehouse", "");
         System.out.println(warehouse);
 //        System.out.println(warehouse.location());
     }

@@ -4,7 +4,6 @@ import ua.util.Utils;
 
 import java.util.Objects;
 
-
 public class Warehouse {
     private String name;
     private String location;
@@ -26,7 +25,7 @@ public class Warehouse {
 
     public void setName(String name) {
         if(!Utils.checkString(name))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Incorrect name");
         this.name = name;
     }
 
@@ -36,7 +35,7 @@ public class Warehouse {
 
     public void setLocation(String location) {
         if(!Utils.checkString(location))
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Incorrect location");
         this.location = location;
     }
 
